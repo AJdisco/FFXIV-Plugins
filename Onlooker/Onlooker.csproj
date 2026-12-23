@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <Author>Your name here</Author>
+    <Name>Onlooker</Name>
+    <Punchline>Remembers who targets and whispers you.</Punchline>
+    <Description>Logs where and how often other players target or whisper you, with a notes field for each person.
+Includes a small live window and optional name colours and ground rings.
+Commands: /onlooker (log), /onlooker mini (live window), /onlooker config (settings).</Description>
+    <Tags>target;whisper;tell;notes;nameplate</Tags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Dalamud looks for images\icon.png next to the plugin when it is loaded as a dev plugin. -->
+    <Content Include="..\images\Onlooker.png" Link="images\icon.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
