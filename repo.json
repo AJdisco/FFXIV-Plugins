@@ -40,5 +40,26 @@
     "DownloadLinkInstall": "https://github.com/AJdisco/FFXIV-Plugins/releases/download/v1.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AJdisco/FFXIV-Plugins/releases/download/v1.1.1.0/latest.zip",
     "LastUpdate": "1792497600"
+  },
+  {
+    "Author": "AJdisco",
+    "Name": "Onlooker",
+    "InternalName": "Onlooker",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Logs where and how often other players target or whisper you, with a notes field for each person. Includes a small live window, name colours and ground rings.",
+    "Punchline": "Remembers who targets and whispers you.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/AJdisco/FFXIV-Plugins",
+    "Tags": [
+      "target",
+      "whisper",
+      "notes"
+    ],
+    "CommandName": "/onlooker",
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/AJdisco/FFXIV-Plugins/main/Images/OnlookerIcon.png",
+    "DownloadLinkInstall": "https://github.com/AJdisco/FFXIV-Plugins/releases/download/Onlooker-v1.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/AJdisco/FFXIV-Plugins/releases/download/Onlooker-v1.0.0.0/latest.zip",
+    "LastUpdate": "1798053159"
   }
 ]
